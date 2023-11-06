@@ -7,3 +7,13 @@ Lighthouse is een geautomatiserde test die veel voorkomende toegankelijkheidspro
 - Test de website met een screenreader, zoals beschreven in het artikel "How To Do an Accessibility Review - Try it with a screen reader"
 - Test de interactive elements en headings and landmarks van de website, zoals beschreven in het artikel "How To Do an Accessibility Review"
 - Documenteer je bevindingen in de Wiki
+
+## Handmatige testen resultaten
+
+### Keyboard navigatie test
+
+### Screenreader test
+
+### Interactieve elements test
+
+### Headings and landmarks test
