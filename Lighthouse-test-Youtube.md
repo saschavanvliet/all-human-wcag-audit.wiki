@@ -13,13 +13,3 @@ Disabling zooming is problematic for users with low vision who rely on screen ma
 - Schrijf bij de problemen hoe je dit in code zou kunnen oplossen.
 
 ### Slechte uitkomsten/verbeterpunten
-
-## Handmatige testen resultaten
-
-### Keyboard navigatie test
-
-### Screenreader test
-
-### Interactieve elements test
-
-### Headings and landmarks test
