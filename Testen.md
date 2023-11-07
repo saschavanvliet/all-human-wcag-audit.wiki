@@ -9,13 +9,33 @@ Zie hier een screenshot van de accessibility test van de website: YouTube.
 
  ### Verbeterpunten
 
-- ``[user-scalable="no"]`` is used in the ``<meta name="viewport">`` element or the ``[maximum-scale]`` attribute is less than 5.
+- "``[user-scalable="no"]`` is used in the ``<meta name="viewport">`` element or the ``[maximum-scale]`` attribute is less than 5."
+
 --> Het is belangrijk om rekening te houden met mensen die slecht kunnen zien. Zij zouden dan graag hun scherm wat groter willen maken en YouTube faalt hierin dus. YouTube dus de zoomfunctie moeten instellen.
 
-- Bekijk het Lighthouse rapport en documenteer de problemen en de goede uitkomsten van de test in de Wiki.
-- Schrijf bij elke onderdeel in je eigen woorden wat het betekent.
-- Schrijf bij de problemen hoe je dit in code zou kunnen oplossen.
+- Attributen komen niet overeen met rol
 
+--> Wanneer attributen niet overeenkomen met de rol, worden de aria-* attributen ongeldig gemaakt. Dit betekent dat het belangrijk is om de juiste attributen te gebruiken die specifiek zijn bedoeld voor de ARIA-rol die aan een element is toegewezen. 
+
+--> Voorbeeld vanuit de site YouTube: `<div class="chip-container" tabindex="1" aria-label="Ontdekken">`. Hierbij matcht de gegeven naam 'ontdekken' niet met het icoontje dat er staat.
+
+- Een html element heeft heeft 'lang' attribuut
+
+--> Als een pagina geen 'lang'-attribuut specificeert, gaat een screenreader ervan uit dat de pagina in de standaardtaal staat die de gebruiker koos bij het instellen van de screenreader. Als de pagina niet daadwerkelijk in de standaardtaal staat, kan de screenreader de tekst op de pagina mogelijk niet correct aankondigen. Het is daarom belangrijk om het 'lang'-attribuut te gebruiken om de taal van de pagina expliciet aan te geven, zodat de screenreader de juiste taal kan herkennen en correct kan weergeven voor gebruikers die vertrouwen op deze technologie voor toegang tot de inhoud.
+
+- Sommige links hebben geen duidelijke naam
+
+--> Tekst van links (en alternatieve tekst voor afbeeldingen, wanneer ze als links worden gebruikt) die waarneembaar, uniek en focusbaar is, verbetert de navigatie-ervaring voor gebruikers van screenreaders. Het is belangrijk dat de tekst die als link fungeert, duidelijk en beschrijvend is, zodat gebruikers met een screenreader begrijpen waar de link naartoe leidt. Het helpt hen bij het effectief navigeren door de inhoud. 
+
+--> Voorbeeld: Er staat bij een link 'naar kanaal gaan'. Hierbij wordt er echter niet gespecificeerd naar welk kanaal je toe wordt geleid. Dit is erg problematisch.
+
+- Sommige elementen hebben een tabindex waarde groter dan 0
+
+--> Een waarde groter dan 0 geeft een expliciete navigatievolgorde aan. Hoewel dit technisch gezien geldig is, leidt dit vaak tot frustrerende ervaringen voor gebruikers die afhankelijk zijn van ondersteunende technologieën. Dit komt doordat de volgorde van de elementen in de website niet meer overeenkomt met de logische volgorde van de inhoud. Een expliciete navigatievolgorde betekent dat elementen op een webpagina specifiek zijn genummerd om de volgorde van toegankelijkheid te bepalen. In code zou je dit kunnen oplossen door de tabindex een waarde te geven die groter is dan 1.
+
+- `<video> elements contain a <track> element with [kind="captions"]`
+
+--> Dit houdt in dat video's zelf geen caption hebben geimplementeerd op YouTube. 
 
 ## Handmatige testen resultaten
 
