@@ -49,8 +49,11 @@ Zie hier een screenshot van de accessibility test van de website: YouTube.
 - Test de interactive elements en headings and landmarks van de website, zoals beschreven in het artikel "How To Do an Accessibility Review"
 - Documenteer je bevindingen in de Wiki
 
-### Keyboard navigatie test
+## Handmatige tests
+Handmatige tests zijn van essentieel belang omdat ze in staat zijn om problemen met betrekking tot de toegankelijkheid van een website op te sporen. Soms worden bepaalde problemen namelijk over het hoofd worden gezien door geautomatiseerde tests, zoals bijvoorbeeld een lighthouse test. Hoewel computers bepaalde problemen kunnen identificeren, hebben mensen een beter begrip van de werkelijke gebruikerservaring. Door handmatige tests uit te voeren, kunnen we er zeker van zijn dat de website voor iedereen toegankelijk is. 
 
+### Keyboard navigatie test
+Sommige mensen zijn niet in staat een muis te gebruiken en vertrouwen op het toetsenbord om websites op websites te kunnen navigeren. Het dus erg belangrijk dat websites goed reageren op toetsenbordcommando's, zodat ze door iedereen gebruikt kunnen worden. Dit houdt in dat wanneer je op de tab-toets drukt, je op een logische wijze door verschillende delen van de website kunt navigeren. Belangrijke knoppen en velden moeten visueel gemarkeerd worden met een focus-ring, zodat je kunt zien waar je je bevindt op de site. Dit draagt bij aan het gemakkelijk gebruik van de website voor iedereen, inclusief mensen met specifieke behoeften.
 ### Screenreader test
 
 ### Interactieve elements test
