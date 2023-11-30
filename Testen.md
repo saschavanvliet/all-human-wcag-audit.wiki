@@ -59,5 +59,14 @@ Sommige mensen zijn niet in staat een muis te gebruiken en vertrouwen op het toe
 Over het algemeen doet de screenreader het best goed voor de site YouTube. Iets te goed als je het mij vraagt, want ik krijg hem nu helemaal niet meer uit. Er vielen mij wel een paar dingen op. Allereerst werd bijvoorbeeld de advertentie niet voorgelezen. Dit is gek, want als je slechtziend bent bijvoorbeeld wil je wel weten wat een bepaalde link is voordat je er op klikt. Ik ging vervolgens kijken bij het inspecteren en het bleek dat er geen alt aanwezig was in de specifieke advertentie. Daarnaast viel het me op dat de gebruikte screenreader niet goed Engelse teksten kon voorlezen. Dit is ook een limitatie, omdat je eigenlijk wil dat een screenreader zowel Engels als Nederlandse teksten kan voorlezen. Ten slotte zag ik dat de knop waarbij je shorts op YouTube af kan sluiten niet heel goed gedefinieerd was in de alt tekst. Er stond: niet geinteresseerd, maar dit is niet heel duidelijk. Ik zou bijvoorbeeld aanraden om neer te zetten: shorts afsluiten.
 
 ### Interactieve elements test
+YouTube is op het gebied van interactieve elementen heel sterk. Zo is het heel erg duidelijk dat er iets gebeurt wanneer je hovert over een video op de site. Wanneer je over het plaatje heen hovert verandert dit namelijk in een video. Dat verschil is hieronder te zien:
+
+<img width="286" alt="image" src="https://github.com/saschavanvliet/all-human-wcag-audit/assets/144007519/434d8b0f-34fa-4583-9d7a-32397e95194a">
+
+<img width="292" alt="image" src="https://github.com/saschavanvliet/all-human-wcag-audit/assets/144007519/3b1b3550-bac8-4a27-8ba4-914c72c937fe">
+
 
 ### Headings and landmarks test
+Voor de koppen en landmark testen heb ik de site geinspecteerd. Ik heb hierbij gekeken naar of de site koppen heeft weergegeven aan de hand van een logische hierarchie. Ik kon hier echter geen duidelijk resultaat vinden qua koppen. Ik heb namelijk gezocht via de control f toets en dit gaf niet veel.
+
+<img width="461" alt="image" src="https://github.com/saschavanvliet/all-human-wcag-audit/assets/144007519/dfe93956-1065-44cc-a7ab-89720f78ecf2">
