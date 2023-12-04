@@ -40,16 +40,6 @@ Zie hier een screenshot van de accessibility test van de website: YouTube.
 --> Dit houdt in dat video's zelf geen caption hebben geimplementeerd op YouTube. 
 
 ## Handmatige testen resultaten
-
-[Aanpak](https://github.com/fdnd-task/all-human-wcag-audit/blob/main/docs/INSTRUCTIONS.md#aanpak-1)
-- Lees de handmatige checks die in het Lighthouse rapport worden genoemd
-- Vergelijk de lijst met de checklist van de A11Y Project checklist. Je zult dan zien dat hier (ongeveer) dezelfde checks staan maar dan anders georganiseerd
-- Begin met het testen van de website met je keyboard, zoals beschreven in het artikel "How To Do an Accessibility Review - Start with the keyboard"
-- Test de website met een screenreader, zoals beschreven in het artikel "How To Do an Accessibility Review - Try it with a screen reader"
-- Test de interactive elements en headings and landmarks van de website, zoals beschreven in het artikel "How To Do an Accessibility Review"
-- Documenteer je bevindingen in de Wiki
-
-## Handmatige tests
 Handmatige tests zijn van essentieel belang omdat ze in staat zijn om problemen met betrekking tot de toegankelijkheid van een website op te sporen. Soms worden bepaalde problemen namelijk over het hoofd worden gezien door geautomatiseerde tests, zoals bijvoorbeeld een lighthouse test. Hoewel computers bepaalde problemen kunnen identificeren, hebben mensen een beter begrip van de werkelijke gebruikerservaring. Door handmatige tests uit te voeren, kunnen we er zeker van zijn dat de website voor iedereen toegankelijk is. 
 
 ### Keyboard navigatie test
